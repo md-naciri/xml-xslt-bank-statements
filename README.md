@@ -1,9 +1,8 @@
+# Bank statements with XML and XSLT
 
-# Activité Pratique - Technologie XML
+This project manages bank account statements using XML and related technologies.
 
-This repository contains solutions for an XML practical exercise focused on managing bank account statements using XML and related technologies.
-
-## Exercice Description
+## Description
 
 The objective is to develop an application to manage bank account statements. The data is stored in XML files with the following format:
 
@@ -21,7 +20,7 @@ The objective is to develop an application to manage bank account statements. Th
 </releve>
 ```
 
-### Travail demandé
+### What it does
 
 1. **Elaborer la structure graphique de l’arbre XML**
    - Créer une représentation graphique de l’arbre XML de ce document.
